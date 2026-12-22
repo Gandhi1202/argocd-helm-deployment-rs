@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: sw-cont
-          image: shaikmustafa/dm
+          image: shaikmustafa/cycle
           ports:
             - containerPort: 80
           resources:
